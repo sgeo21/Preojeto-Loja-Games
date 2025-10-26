@@ -46,10 +46,9 @@ public class Produto {
 	@NotBlank(message = "O atributo foto é obrigatório!")
 	private String foto;
 
-	// sexto atributo categoriaId, do tipo Long (ainda farei na próxima etapa o
-	// relacionamento com a tabela categoria)
+	// sexto atributo categoriaId, do tipo Long 
 	// definir a junção das tabelas
-	@ManyToOne // define a ligação, muitas postagens para um tema
+	@ManyToOne // define a ligação, muitos produtos para uma categoria
 	@JsonIgnoreProperties("produto")
 	private Categoria categoria;
 
